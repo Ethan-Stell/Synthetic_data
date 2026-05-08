@@ -1,41 +1,41 @@
 Class,Description
-I,While screwing in a lightbulb an electrician cut his finger, requiring him to clean his wound and apply a bandage before returning to work.
-I,A mechanic was tightening a bolt on a hydraulic press when the wrench slipped and scraped his knuckle, he washed it off and put on a band-aid before finishing the job.
-I,During inventory a warehouse worker reached into a box and got a small cut from a sharp metal edge, he applied pressure with a tissue and used the first aid kit before continuing his shift.
-I,While moving pallets a forklift operator bumped his elbow on the door frame causing minor pain, he rubbed it for a minute and continued working with no issues.
-I,A welder was cleaning his workstation when a piece of metal shaving poked through his glove into his palm, he removed it and cleaned the tiny puncture before getting back to work.
-I,While stocking shelves a retail worker caught his thumb on a protruding nail causing a shallow cut, he wrapped it with gauze from the break room and resumed his shift without delay.
-I,A painter was scraping old paint when a chip flew up and scratched the side of his hand, he rinsed it under the tap and applied a small adhesive bandage before continuing.
-I,During assembly work a factory worker's finger got pinched between two plastic components causing minor bruising, he shook it off and iced it during his break with no further treatment needed.
-I,While unloading a delivery truck a dock worker got a splinter in his index finger from a wooden pallet, he pulled it out with tweezers and applied antiseptic before finishing the unload.
-I,A carpenter was hammering when he missed the nail and struck his thumb causing it to swell slightly, he put ice on it for ten minutes and completed his work with minor discomfort.
-II,A worker was working in a dusty room when he began to feel short of breath, after leaving work early and being evaluated by a doctor he was able to return to work the next day with no issues.
-II,During welding operations a spark landed on a worker's neck causing a small burn, he was treated at the medical clinic with ointment and returned to work the same afternoon.
-II,A technician was carrying a toolbox down stairs when he missed a step and twisted his wrist catching himself, the doctor wrapped it and gave him painkillers allowing him to return the next day.
-II,While pouring chemicals into a mixing tank some solution splashed onto a worker's forearm below his sleeve, he used the emergency shower and was checked by medical who applied cream and cleared him for work.
-II,A machine operator reached into equipment to clear a jam and pinched his finger between two parts causing a blood blister, the clinic drained it and bandaged it so he could finish his shift on light duty.
-II,A worker was grinding metal when debris flew into his eye despite safety glasses, medical irrigated his eye and removed the particle allowing him to return after a two hour break.
-II,During a steam line repair hot condensate sprayed onto a worker's hand causing a second degree burn, the clinic treated it with specialized dressing and he returned on modified duty the following morning.
-II,A landscaper was trimming hedges when the blade slipped and cut into his forearm requiring four stitches, the urgent care center closed the wound and he was back at work three days later.
-II,While moving equipment a worker strained his lower back lifting incorrectly, the company doctor prescribed muscle relaxants and he returned after a four day rest period with lifting restrictions.
-II,A lab technician spilled corrosive acid on her shoe which soaked through burning her foot, emergency response neutralized it and medical treated the chemical burn clearing her to work the next week.
-III,While working on the shop floor a technician slipped in a puddle of water and suffered a grade 1 ankle sprain, requiring him to be off his feet for 1.5 weeks before returning to work.
-III,A maintenance worker fell from a 2 meter ladder when it shifted unexpectedly, he landed on his shoulder tearing a muscle which required 3 weeks off work and physical therapy.
-III,During grinding work a metal fragment shot out and hit a worker's face cutting through his cheek requiring 6 stitches, he was off work for 12 days due to swelling and infection risk.
-III,A loader operator was moving heavy pipes when one shifted and crushed two of his fingers against the machine frame breaking them, he needed surgery and was out for 5 weeks recovering.
-III,While cleaning a tank a worker was exposed to caustic fumes that burned his throat and lungs, he spent 4 days in hospital and was off work for 3 weeks recovering from respiratory damage.
-III,A construction worker was struck by a falling tool from scaffolding above which fractured his collarbone, he required 4 weeks off work and limited mobility during recovery.
-III,During machine maintenance a mechanic's hand was caught in a conveyor belt yanking his arm and tearing ligaments in his elbow, surgery was needed and he was out for 6 weeks with ongoing physical therapy.
-III,A forklift operator collided with a rack causing product to fall and strike his head resulting in a concussion and scalp laceration requiring 8 stitches, he missed 2.5 weeks and had lingering headaches.
-III,While handling chemical drums one leaked onto a worker's legs causing chemical burns on 8% of his body, he spent 5 days hospitalized and was off work for 4 weeks during skin treatment.
-III,A roofer lost his footing on wet shingles and fell 4 meters onto concrete breaking his hip and wrist, he underwent surgery and was unable to work for 7 weeks while bones healed.
-IV,While operating a baler the worker was adjusting boxes when his arm became stuck inside the machine crushing it, leading to months of recovery and eventually amputation which put him out of work for 8 months.
-IV,A crane operator was moving a steel beam when the rigging failed and it swung into another worker pinning him against a wall, he suffered crushed ribs and internal bleeding requiring 4 months recovery and permanent breathing issues.
-IV,During electrical work a technician contacted a live 480V line causing severe arc flash burns over 30% of his body, he spent 6 weeks in the burn unit and was unable to return to work due to permanent scarring and nerve damage.
-IV,A worker entered a confined space without testing oxygen levels and collapsed from gas exposure, rescue took 15 minutes causing brain damage that left him unable to work and requiring assisted living care.
-IV,While working under a suspended load the cable snapped and a 3 ton piece of equipment fell on a worker's legs completely crushing them, both legs were amputated and he was out of work permanently on disability.
-IV,During maintenance a worker became entangled in rotating machinery that tore off his right arm at the shoulder, he survived after emergency surgery but faced a year of recovery and permanent disability preventing his return.
-IV,A refinery worker was engulfed in a flash fire when flammable vapors ignited causing third degree burns over 45% of his body, after 3 months in intensive care he was left permanently disabled and unable to work.
-IV,While working at height a scaffold collapsed dropping a worker 8 meters onto rebar which impaled his abdomen and spine, he survived but was paralyzed from the waist down ending his career permanently.
-IV,A worker was struck by a reversing vehicle in the yard which ran over his pelvis and abdomen causing massive internal injuries, despite multiple surgeries he suffered permanent organ damage and could never return to work.
-IV,A mill worker's clothing became caught in a rolling machine pulling him into the mechanism and causing catastrophic crush injuries to his torso, he died at the scene before emergency services could free him from the equipment.
+I,"While screwing in a lightbulb an electrician cut his finger, requiring him to clean his wound and apply a bandage before returning to work."
+I,"A mechanic was tightening a bolt on a hydraulic press when the wrench slipped and scraped his knuckle, he washed it off and put on a band-aid before finishing the job."
+I,"During inventory a warehouse worker reached into a box and got a small cut from a sharp metal edge, he applied pressure with a tissue and used the first aid kit before continuing his shift."
+I,"While moving pallets a forklift operator bumped his elbow on the door frame causing minor pain, he rubbed it for a minute and continued working with no issues."
+I,"A welder was cleaning his workstation when a piece of metal shaving poked through his glove into his palm, he removed it and cleaned the tiny puncture before getting back to work."
+I,"While stocking shelves a retail worker caught his thumb on a protruding nail causing a shallow cut, he wrapped it with gauze from the break room and resumed his shift without delay."
+I,"A painter was scraping old paint when a chip flew up and scratched the side of his hand, he rinsed it under the tap and applied a small adhesive bandage before continuing."
+I,"During assembly work a factory worker's finger got pinched between two plastic components causing minor bruising, he shook it off and iced it during his break with no further treatment needed."
+I,"While unloading a delivery truck a dock worker got a splinter in his index finger from a wooden pallet, he pulled it out with tweezers and applied antiseptic before finishing the unload."
+I,"A carpenter was hammering when he missed the nail and struck his thumb causing it to swell slightly, he put ice on it for ten minutes and completed his work with minor discomfort."
+II,"A worker was working in a dusty room when he began to feel short of breath, after leaving work early and being evaluated by a doctor he was able to return to work the next day with no issues."
+II,"During welding operations a spark landed on a worker's neck causing a small burn, he was treated at the medical clinic with ointment and returned to work the same afternoon."
+II,"A technician was carrying a toolbox down stairs when he missed a step and twisted his wrist catching himself, the doctor wrapped it and gave him painkillers allowing him to return the next day."
+II,"While pouring chemicals into a mixing tank some solution splashed onto a worker's forearm below his sleeve, he used the emergency shower and was checked by medical who applied cream and cleared him for work."
+II,"A machine operator reached into equipment to clear a jam and pinched his finger between two parts causing a blood blister, the clinic drained it and bandaged it so he could finish his shift on light duty."
+II,"A worker was grinding metal when debris flew into his eye despite safety glasses, medical irrigated his eye and removed the particle allowing him to return after a two hour break."
+II,"During a steam line repair hot condensate sprayed onto a worker's hand causing a second degree burn, the clinic treated it with specialized dressing and he returned on modified duty the following morning."
+II,"A landscaper was trimming hedges when the blade slipped and cut into his forearm requiring four stitches, the urgent care center closed the wound and he was back at work three days later."
+II,"While moving equipment a worker strained his lower back lifting incorrectly, the company doctor prescribed muscle relaxants and he returned after a four day rest period with lifting restrictions."
+II,"A lab technician spilled corrosive acid on her shoe which soaked through burning her foot, emergency response neutralized it and medical treated the chemical burn clearing her to work the next week."
+III,"While working on the shop floor a technician slipped in a puddle of water and suffered a grade 1 ankle sprain, requiring him to be off his feet for 1.5 weeks before returning to work."
+III,"A maintenance worker fell from a 2 meter ladder when it shifted unexpectedly, he landed on his shoulder tearing a muscle which required 3 weeks off work and physical therapy."
+III,"During grinding work a metal fragment shot out and hit a worker's face cutting through his cheek requiring 6 stitches, he was off work for 12 days due to swelling and infection risk."
+III,"A loader operator was moving heavy pipes when one shifted and crushed two of his fingers against the machine frame breaking them, he needed surgery and was out for 5 weeks recovering."
+III,"While cleaning a tank a worker was exposed to caustic fumes that burned his throat and lungs, he spent 4 days in hospital and was off work for 3 weeks recovering from respiratory damage."
+III,"A construction worker was struck by a falling tool from scaffolding above which fractured his collarbone, he required 4 weeks off work and limited mobility during recovery."
+III,"During machine maintenance a mechanic's hand was caught in a conveyor belt yanking his arm and tearing ligaments in his elbow, surgery was needed and he was out for 6 weeks with ongoing physical therapy."
+III,"A forklift operator collided with a rack causing product to fall and strike his head resulting in a concussion and scalp laceration requiring 8 stitches, he missed 2.5 weeks and had lingering headaches."
+III,"While handling chemical drums one leaked onto a worker's legs causing chemical burns on 8% of his body, he spent 5 days hospitalized and was off work for 4 weeks during skin treatment."
+III,"A roofer lost his footing on wet shingles and fell 4 meters onto concrete breaking his hip and wrist, he underwent surgery and was unable to work for 7 weeks while bones healed."
+IV,"While operating a baler the worker was adjusting boxes when his arm became stuck inside the machine crushing it, leading to months of recovery and eventually amputation which put him out of work for 8 months."
+IV,"A crane operator was moving a steel beam when the rigging failed and it swung into another worker pinning him against a wall, he suffered crushed ribs and internal bleeding requiring 4 months recovery and permanent breathing issues."
+IV,"During electrical work a technician contacted a live 480V line causing severe arc flash burns over 30% of his body, he spent 6 weeks in the burn unit and was unable to return to work due to permanent scarring and nerve damage."
+IV,"A worker entered a confined space without testing oxygen levels and collapsed from gas exposure, rescue took 15 minutes causing brain damage that left him unable to work and requiring assisted living care."
+IV,"While working under a suspended load the cable snapped and a 3 ton piece of equipment fell on a worker's legs completely crushing them, both legs were amputated and he was out of work permanently on disability."
+IV,"During maintenance a worker became entangled in rotating machinery that tore off his right arm at the shoulder, he survived after emergency surgery but faced a year of recovery and permanent disability preventing his return."
+IV,"A refinery worker was engulfed in a flash fire when flammable vapors ignited causing third degree burns over 45% of his body, after 3 months in intensive care he was left permanently disabled and unable to work."
+IV,"While working at height a scaffold collapsed dropping a worker 8 meters onto rebar which impaled his abdomen and spine, he survived but was paralyzed from the waist down ending his career permanently."
+IV,"A worker was struck by a reversing vehicle in the yard which ran over his pelvis and abdomen causing massive internal injuries, despite multiple surgeries he suffered permanent organ damage and could never return to work."
+IV,"A mill worker's clothing became caught in a rolling machine pulling him into the mechanism and causing catastrophic crush injuries to his torso, he died at the scene before emergency services could free him from the equipment."
